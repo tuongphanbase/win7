@@ -169,8 +169,10 @@ export default {
           || getPathName(a.path).localeCompare(getPathName(b.path)));
     },
     run(line) {
-      const trimmed = line.trim();
+      let trimmed = line.trim();
       if (!trimmed) return;
+      // Like the real cmd.exe, accept "cd.." and "cd\" with no space.
+      trimmed = trimmed.replace(/^(cd|chdir)(?=[.\\/])/i, '$1 ');
       const [rawCmd, ...rest] = trimmed.split(/\s+/);
       const cmd = rawCmd.toLowerCase();
       const arg = trimmed.slice(rawCmd.length).trim();
