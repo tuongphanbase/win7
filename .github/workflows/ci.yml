@@ -26,3 +26,5 @@ jobs:
         run: npm run lint
       - name: Build
         run: npx vite build --base="/${{ github.event.repository.name }}/"
+      - name: Smoke test
+        run: npm test

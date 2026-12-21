@@ -49,11 +49,14 @@ and Calendar are shown at first.
 
 ## Run it locally
 
+Needs Node.js 20.19+ or 22.12+ (Vite 8).
+
 ```bash
 npm ci
 npm run dev      # start with hot reload
 npm run build    # production build in dist/
 npm run lint
+npm test         # smoke test of dist/ in jsdom (run the build first)
 ```
 
 ## Deploying
