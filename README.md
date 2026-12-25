@@ -1,6 +1,7 @@
 <div align="center">
   <img src="public/favicon.ico" height="96" alt=""/>
   <h1>Windows 7 on the web</h1>
+  <p>Live page: <a href="https://tuongphanbase.github.io/win7/">https://tuongphanbase.github.io/win7/</a></p>
   <p>A Windows 7 desktop that runs in the browser, built with Vue 3 and Vite.</p>
   <img src="screen-record.gif" height="281" alt="Screen recording of the desktop"/>
 </div>
